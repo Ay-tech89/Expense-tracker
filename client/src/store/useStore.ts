@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { User, Transaction, Budget, Goal, StatsSummary, CategoryStat, TrendStat } from "../types";
 
-const API_URL = (import.meta.env.VITE_API_URL || "http://localhost:3002") + "/api";
+const API_URL = ((import.meta as any).env.VITE_API_URL || "http://localhost:3002") + "/api";
 
 interface StoreState {
   token: string | null;
