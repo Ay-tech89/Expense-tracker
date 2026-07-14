@@ -287,7 +287,7 @@ export default function Dashboard() {
                     outerRadius={80}
                     paddingAngle={4}
                   >
-                    {categoryStats.map((entry, index) => (
+                    {categoryStats.map((_, index) => (
                       <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
                     ))}
                   </Pie>

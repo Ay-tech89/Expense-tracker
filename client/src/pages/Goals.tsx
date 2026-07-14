@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useStore } from "../store/useStore";
-import { Plus, Trash2, Edit2, Coins, Calendar, CheckCircle2, ChevronRight } from "lucide-react";
+import { Plus, Trash2, Edit2, Coins, Calendar, CheckCircle2 } from "lucide-react";
 import GoalModal from "../components/GoalModal";
 import { playClick } from "../utils/sound";
 import { Goal } from "../types";

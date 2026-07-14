@@ -19,7 +19,6 @@ export function parseCSV(csvText: string): Omit<Transaction, "id">[] {
   const lines = csvText.split("\n").map((line) => line.trim()).filter((line) => line.length > 0);
   if (lines.length <= 1) return [];
 
-  const headers = lines[0].split(",").map((h) => h.trim().toLowerCase());
   const transactions: Omit<Transaction, "id">[] = [];
 
   for (let i = 1; i < lines.length; i++) {

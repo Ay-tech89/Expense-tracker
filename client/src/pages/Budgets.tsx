@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useStore } from "../store/useStore";
-import { Plus, Trash2, PiggyBank, Edit2, AlertCircle, Info, Calendar } from "lucide-react";
+import { Plus, Trash2, PiggyBank, Edit2, Info, Calendar } from "lucide-react";
 import BudgetModal from "../components/BudgetModal";
 import { playClick } from "../utils/sound";
 import { Budget } from "../types";

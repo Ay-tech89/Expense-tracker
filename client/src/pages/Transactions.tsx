@@ -3,7 +3,6 @@ import { useStore } from "../store/useStore";
 import {
   Search,
   Plus,
-  ArrowUpDown,
   Edit2,
   Trash2,
   Download,
